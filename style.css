@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(180deg, #0b2b33, #00e6a7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 340px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 255, 170, 0.4);
+    backdrop-filter: blur(10px);
+    transition: 0.5s ease-in-out;
+}
+
+.form-box {
+    text-align: center;
+    animation: fadeIn 1s forwards;
+}
+
+.hidden {
+    display: none;
+}
+
+.title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2em;
+    color: #aef9e6;
+    text-shadow: 0 0 10px #00ffc8;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    text-align: left;
+    margin: 15px 0;
+}
+
+.input-box label {
+    display: block;
+    color: #b0ffae;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: #101c1f;
+    color: #aef9e6;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    background: #0e2e2a;
+    box-shadow: 0 0 8px #00ffc8;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #aef9e6, #6de1b7);
+    color: #0e2e2a;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00ffc8;
+}
+
+.text {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #b9fff1;
+}
+
+.text a {
+    color: #00cfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.text a:hover {
+    text-decoration: underline;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

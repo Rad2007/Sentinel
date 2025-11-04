@@ -339,8 +339,11 @@ class ChatClientWindow(QWidget):
         
         self.chat_histories = {
             "# Загальний": ["Ласкаво просимо до # Загальний!"],
-            "@ Друг1": ["Ви почали приватний чат з @ Друг1."],
-            "@ Друг2": ["Ви почали приватний чат з @ Друг2."]
+            "groupmain": ["Ласкаво просимо до групи 'groupmain'!"],
+            "petrosya": ["Ласкаво просимо до групи 'petrosya'!"],
+            "polinux": ["Ласкаво просимо до групи 'polinux'!"],
+            "irinux": ["Ласкаво просимо до групи 'irinux'!"],
+            "igoronya": ["Ласкаво просимо до групи 'igoronya'!"]
         }
         self.current_chat = None
 
@@ -635,4 +638,5 @@ if __name__ == "__main__":
     window = MainWindow()
     window.show()
     
+
     sys.exit(app.exec())

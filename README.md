@@ -1,3 +1,18 @@
+# Sentinel
+
+A compact login and sign-up interface prototype. The project includes a Python entry point and web interface files.
+
+## Project guide
+
+- `main.py` — Python entry point
+- `Example/` — example materials
+
+## Interface preview
+
+The interface contains separate Login and Sign Up views. The original interface markup is preserved below for reference.
+
+---
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
